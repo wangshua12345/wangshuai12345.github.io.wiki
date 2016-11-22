@@ -18,5 +18,17 @@ _function？_
 # **servlet**   > servlet的存在就是客户端的存在
     1,使用HttpServletResponse接口 用来获得html表单的参数，获取http请求首部信息，或者获取cookie
     2,使用HttpServletResponse接口 设置http响应首部，内容类型（html/text,application/pdf/jar/zar/）,获得一个文本流，一个二进制流重定向，或者像响应增加cookie.
-    3,service生命周期1，servlet类加载  2，servlet实例化
+    3,service生命周期  1，servlet类加载  2，servlet实例化 3,调用init()方法 4，调用service(),5 调用destory()
+    4,  ServletConfig,                                     ServletContext区别
+        * 每个Servlet都有一个ServletConfig对象 。            1. 每个WebYing应用都有一个ServletContext。
+        *用于向servlet传递部署时信息，而你不想把这个           2，用于访问web应用参数。
+          信息硬编码到servlet中。                            3，相当于应用的一个公告栏，可以在这里放些信息。
+        *用于访问servletContext。。                          4，用于得到服务器信息，包括容器的版本以及所支持的api版本。
+        *参数都在部署描述文件中配置。
+
+
+
+
+
+
                                                                                                                                                                                                                                                                                                                                                
