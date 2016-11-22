@@ -1,4 +1,4 @@
-**容器概念**
+# **容器概念**
 
 _why?_
 
@@ -13,4 +13,10 @@ _function？_
 
    **容器如何处理请求** 
  
-        1，用户点击一个链接，只指向一个servlet（通过映射）而不是一个静态页面------->>容器看出这个请求要的是一个servlet所以创建两个对象HttpServletResponse,HttpServletResponse-------->>容器根据请求的url找到正确的servlet，并未这个请求创建一个线程，并把请求和响应传给这个servlet-------->>容器调用 servlet的service（）方法，service()则调用dopost(),doget()方法-------->>线程结束。                                                                                                                                                                                                                                                                                                                                                  
+        1，用户点击一个链接，只指向一个servlet（通过映射）而不是一个静态页面------->>容器看出这个请求要的是一个servlet所以创建两个对象HttpServletResponse,HttpServletResponse-------->>容器根据请求的url找到正确的servlet，并未这个请求创建一个线程，并把请求和响应传给这个servlet-------->>容器调用 servlet的service（）方法，service()则调用dopost(),doget()方法-------->>线程结束。
+
+# **servlet**   > servlet的存在就是客户端的存在
+    1,使用HttpServletResponse接口 用来获得html表单的参数，获取http请求首部信息，或者获取cookie
+    2,使用HttpServletResponse接口 设置http响应首部，内容类型（html/text,application/pdf/jar/zar/）,获得一个文本流，一个二进制流重定向，或者像响应增加cookie.
+    3,service生命周期1，servlet类加载  2，servlet实例化
+                                                                                                                                                                                                                                                                                                                                               
